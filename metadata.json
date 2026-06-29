@@ -1,0 +1,6 @@
+{
+  "name": "Omah Barack Homestay Syariah",
+  "description": "Website resmi Hotel / Homestay Atlit Syariah OMAH BARACK. Akomodasi syariah premium yang modern, bersih, super cepat, dan dirancang khusus untuk kenyamanan maksimal lewat perangkat mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

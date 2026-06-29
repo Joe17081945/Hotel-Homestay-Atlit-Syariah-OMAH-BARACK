@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Premium Frosted Glass Indigo & Slate Color Mapping */
+  --color-brand-emerald-50: #f5f3ff; /* Soft violet/indigo tint */
+  --color-brand-emerald-100: #e0e7ff; /* Indigo 100 */
+  --color-brand-emerald-200: #c7d2fe; /* Indigo 200 */
+  --color-brand-emerald-500: #6366f1; /* Indigo 500 */
+  --color-brand-emerald-600: #4f46e5; /* Indigo 600 */
+  --color-brand-emerald-700: #4338ca; /* Indigo 700 */
+  --color-brand-emerald-900: #0f172a; /* Slate 900 */
+  
+  --color-brand-gold-100: #fef3c7; /* Amber 100 */
+  --color-brand-gold-200: #fde68a; /* Amber 200 */
+  --color-brand-gold-500: #4f46e5; /* Indigo 600 for prime accents */
+  --color-brand-gold-600: #312e81; /* Deep Indigo */
+  --color-brand-gold-700: #1e1b4b; /* Extremely rich deep dark indigo */
+  
+  --color-brand-warm-50: #fdfcfb; /* Elegant warm white canvas */
+  --color-brand-warm-100: #f8fafc; /* Slate 50 */
+  --color-brand-warm-200: #f1f5f9; /* Slate 100 */
+}
+
+/* Custom scrollbar and premium CSS enhancements */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfcfb;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fdfcfb;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+/* Glassmorphic custom utilities for Frosted Glass theme */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.glass-effect-dark {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
